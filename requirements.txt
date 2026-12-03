@@ -1,0 +1,4 @@
+openai>=1.40        # used only as a client; it talks to Gemini through Google's OpenAI-compatible endpoint
+rank_bm25>=0.2.2    # keyword search
+python-dotenv>=1.0  # loads the API key from .env
+pytest>=8.0         # offline tests (no API key needed)

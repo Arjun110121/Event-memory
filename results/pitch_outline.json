@@ -1,0 +1,69 @@
+{
+  "title": "Pitch Outline: Pharma Product Launch, Bengaluru",
+  "sections": [
+    {
+      "heading": "Event Structure & Compliance",
+      "points": [
+        "Host a scientific symposium followed by a networking dinner, respecting industry rules on gifts and leisure.",
+        "Schedule the agenda to begin at 7:30 PM so doctors can arrive after clinic hours.",
+        "Ensure all content, stage visuals, and invites go through medical-legal sign-off starting at least 3 weeks out.",
+        "new idea: Tailor the scientific panel specifically to discuss advancements in diabetes care and the new drug."
+      ],
+      "draws_on": [
+        "DOC-5"
+      ]
+    },
+    {
+      "heading": "Production & Vendors",
+      "points": [
+        "Utilize Stagecraft Lights for lighting, noting their day rate of ₹45,000 (rates as of 2024-01) / ₹52,000 per day (rates as of 2025-03) with pan-India travel extra.",
+        "Deploy Frame & Light Studio for photography, maintaining their 5-day edit delivery timeline at ₹25,000 per day (rates as of 2024-01).",
+        "new idea: Source local Bengaluru vendors for stage building and sound to suit the venue setup, applying our standard vendor payment and advance approval policies."
+      ],
+      "draws_on": [
+        "DOC-2",
+        "DOC-3",
+        "DOC-5"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "doc_id": "DOC-5",
+      "quote": "the evening was a scientific symposium with a panel of three senior doctors, followed by a networking dinner.",
+      "verified": true
+    },
+    {
+      "doc_id": "DOC-5",
+      "quote": "Doctors arrived after clinic hours, so the agenda began at 7:30 PM.",
+      "verified": true
+    },
+    {
+      "doc_id": "DOC-5",
+      "quote": "this took 9 working days, so start approvals at least 3 weeks out.",
+      "verified": true
+    },
+    {
+      "doc_id": "DOC-2",
+      "quote": "Vendor: Stagecraft Lights | City: Mumbai | Category: Lighting | Day rate (₹): 45,000 | Notes: Travels pan-India, travel extra",
+      "verified": true
+    },
+    {
+      "doc_id": "DOC-3",
+      "quote": "Lighting was by Stagecraft Lights, who have revised their rate to ₹52,000 per day from April 2025.",
+      "verified": true
+    },
+    {
+      "doc_id": "DOC-2",
+      "quote": "Vendor: Frame & Light Studio | City: Mumbai | Category: Photography | Day rate (₹): 25,000 | Notes: Delivers edits in 5 days",
+      "verified": true
+    }
+  ],
+  "gaps": [
+    "The client brief specifies Bengaluru, whereas our past pharma launch and preferred photography/lighting vendors are based in Mumbai.",
+    "The client brief specifies February, whereas our past relevant pharma launch took place in November and our product launch in Jaipur took place in March.",
+    "The brief is for a diabetes drug, whereas our past pharma experience was for a cardiology drug.",
+    "We lack a pre-approved preferred vendor rate sheet or prior event history specifically for staging, sound, and tents located in Bengaluru."
+  ],
+  "verified_count": 6
+}
